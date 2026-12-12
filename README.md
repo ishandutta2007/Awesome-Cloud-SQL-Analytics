@@ -1,27 +1,20 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud SQL Analytics - Cloud BI, Semantic Layers &amp; Open-Source SQL OLAP Directory" width="100%" />
+</p>
+
 # Awesome-Cloud-SQL-Analytics
 
 ## Top Cloud SQL Analytics Tools Ecosystem
 
-
-
 <p align="center">
-
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-  <img src="https://shields.io" alt="Stars"/>
-
-  <img src="https://shields.io" alt="Forks"/>
-
-  <img src="https://shields.io" alt="Issues"/>
-
-  <img src="https://shields.io" alt="License"/>
-
-  <img src="https://shields.io" alt="PRs Welcome"/>
-
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SQL-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-SQL-Analytics?style=flat-square" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SQL-Analytics/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-SQL-Analytics?style=flat-square" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SQL-Analytics/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-SQL-Analytics?style=flat-square" alt="Issues"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SQL-Analytics/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-SQL-Analytics?style=flat-square" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SQL-Analytics/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 
@@ -147,3 +140,53 @@ Below is a detailed comparison of commercial Cloud SQL Analytics, Enterprise BI,
 | **[Sigma Computing](https://sigmacomputing.com)** | **$1.5B+ Valuation** ($500M+ raised, Series D unicorn; Avenir & Spark) | 📊 Cloud-native analytics platform giving business users an Excel-style spreadsheet interface backed by live SQL pushdown to billions of warehouse rows. | Snowflake, Databricks, BigQuery, Redshift, PostgreSQL, AlloyDB; Input Tables write-back | **~$300+/month** (Entry-level base; Enterprise platform **$3,000–$5,000+/mo** + Creator/Explorer/Viewer seats) | **Free Trial Only**: **14-day free trial** with sample or live cloud data warehouse connections (no permanent free tier) |
 
 | **[Hex](https://hex.tech)** | **$350M+ Est. Valuation** ($100M+ raised, Series B; a16z & Sequoia) | 🔮 Collaborative data workspace combining SQL, Python, no-code charts, Magic AI, and interactive data apps in a reactive notebook DAG. | Snowflake, Databricks, BigQuery, Redshift, DuckDB, PostgreSQL, ClickHouse, dbt | **$36/editor/month** (Team plan + Viewer seats; Enterprise custom-quoted with SSO & VPC) | **Permanent Free Tier**: **Community plan** free forever for up to **3 users** with SQL & Python notebooks |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Below is a curated list of leading open-source Cloud SQL Analytics, Self-Hosted BI, Semantic Layer, and High-Speed SQL OLAP repositories, **sorted by GitHub star count (descending)**:
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Category | Core Capabilities & Stack |
+|:---|:---|:---|
+| **[Grafana](https://github.com/grafana/grafana)** [![Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) | 📊 Observability & SQL BI | Multi-source dashboarding, alerting, and SQL/PromQL exploration across ClickHouse, PostgreSQL, BigQuery, and Snowflake. |
+| **[Apache Superset](https://github.com/apache/superset)** [![Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) | 📈 Enterprise Open-Source BI | Modern data exploration and visualization platform with SQL Lab IDE, 40+ chart types, and Jinja templating. |
+| **[Metabase](https://github.com/metabase/metabase)** [![Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers) | 🔍 Self-Service BI | No-code visual query builder, native SQL editor, embedded analytics, and scheduled Slack/email pulses. |
+| **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers) | ⚡ Real-Time Columnar OLAP | High-performance open-source column-oriented DBMS for sub-second analytical SQL queries at petabyte scale. |
+| **[DuckDB](https://github.com/duckdb/duckdb)** [![Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers) | 🦆 In-Process SQL OLAP | Fast embeddable analytical SQL database querying Parquet, CSV, JSON, Iceberg, and S3 directly. |
+| **[Redash](https://github.com/getredash/redash)** [![Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers) | 📝 SQL Query & Dashboarding | Lightweight SQL-first query editor, visualizations, APIs, and scheduled alerts for data teams. |
+| **[Cube](https://github.com/cube-js/cube)** [![Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers) | 📐 Headless Semantic Layer | Universal semantic layer with pre-aggregations, caching, and SQL/REST/GraphQL APIs for BI & AI agents. |
+| **[Apache Doris](https://github.com/apache/doris)** [![Stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers) | 🚀 MPP Analytical Database | High-concurrency, real-time MPP SQL data warehouse supporting federated lakehouse queries. |
+| **[Trino](https://github.com/trinodb/trino)** [![Stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers) | 🌐 Distributed SQL Query Engine | Fast distributed SQL engine for federated analytics across Iceberg, Delta Lake, Hive, and relational DBs. |
+| **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers) | 🧱 Analytics Engineering & SQL | Version-controlled SQL transformations, testing, documentation, and semantic metric definitions. |
+| **[Evidence](https://github.com/evidence-dev/evidence)** [![Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers) | 📄 BI-as-Code (Markdown + SQL) | Build fast, version-controlled data apps and reports using Markdown and SQL backed by DuckDB/warehouses. |
+| **[SQLPad](https://github.com/sqlpad/sqlpad)** [![Stars](https://img.shields.io/github/stars/sqlpad/sqlpad?style=social&color=white)](https://github.com/sqlpad/sqlpad/stargazers) | 💻 Web SQL Editor | Lightweight web-based SQL editor for running queries and visualizing results across cloud warehouses. |
+| **[Lightdash](https://github.com/lightdash/lightdash)** [![Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers) | 💡 dbt-Native BI | Open-source Looker alternative that turns dbt models and metrics into governed self-service dashboards. |
+| **[Malloy](https://github.com/malloydata/malloy)** [![Stars](https://img.shields.io/github/stars/malloydata/malloy?style=social&color=white)](https://github.com/malloydata/malloy/stargazers) | 🧬 Semantic Modeling Language | Experimental language for describing data relationships and compiling expressive semantic queries to SQL. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-SQL-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-SQL-Analytics&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this curated list of Cloud SQL Analytics tools helpful, please consider **starring** ⭐ this repository and sharing it with your data engineering and analytics teams!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a Pull Request or Issue to suggest new Cloud SQL Analytics platforms, semantic layer tools, or open-source BI/OLAP repositories.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, valuations, and feature sets are based on publicly available information and are subject to change by respective vendors.
