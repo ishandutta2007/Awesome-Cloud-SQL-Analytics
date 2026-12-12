@@ -146,7 +146,7 @@ Below is a detailed comparison of commercial Cloud SQL Analytics, Enterprise BI,
 
 ## 🛠️ Open-Source GitHub Projects
 
-Below is a curated list of leading open-source Cloud SQL Analytics, Self-Hosted BI, Semantic Layer, and High-Speed SQL OLAP repositories, **sorted by GitHub star count (descending)**:
+Below is a curated list of leading open-source Cloud SQL Analytics, Self-Hosted BI, Semantic Layer, and High-Speed SQL OLAP repositories, **sorted by GitHub Stars_Count (descending)**:
 
 ### Top Open-Source Repositories (Ranked by Stars)
 
