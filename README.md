@@ -177,7 +177,9 @@ Below is a curated list of leading open-source Cloud SQL Analytics, Self-Hosted 
 
 ## 💖 Support
 
-If you find this curated list of Cloud SQL Analytics tools helpful, please consider **starring** ⭐ this repository and sharing it with your data engineering and analytics teams!
+Thank you for visiting **Awesome Cloud SQL Analytics**! 🙏 If you found this curated directory helpful, please consider **starring** ⭐, **forking** 🍴, and **sharing** 📢 this repository with your data engineering and analytics teams.
+
+If you'd like to support ongoing curation and maintenance, you can also [![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Sponsor%20on%20GitHub-ea4aaa?style=flat-square&logo=githubsponsors)](https://github.com/sponsors/ishandutta2007) via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007).
 
 ---
 
